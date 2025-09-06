@@ -24,6 +24,7 @@ function Content (props){
         <Part course={props.course.parts[0]} />
         <Part course={props.course.parts[1]} />
         <Part course={props.course.parts[2]} />
+        <Part course={props.course.parts[3]} />
         </>
     )
 }
